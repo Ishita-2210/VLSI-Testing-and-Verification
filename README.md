@@ -21,3 +21,12 @@
 | Redundant / aborted faults | 0 / 0 |
 
 **Files:** in the `01-atalanta` folder
+
+## 02 - RTL to GDS using OpenLane (Sky130)
+**Setup:** Windows with WSL (Ubuntu) and Docker Desktop
+
+**Design:** spm
+
+**Steps:** `make`, `make pdk`, `make mount`, `./flow.tcl -design spm`, then viewed `spm.gds` in KLayout with the sky130A layer files.
+
+**Result:** Flow complete with no setup or hold violations at the typical corner. Max fanout violations were reported as warnings.
