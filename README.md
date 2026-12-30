@@ -30,3 +30,9 @@
 **Steps:** `make`, `make pdk`, `make mount`, `./flow.tcl -design spm`, then viewed `spm.gds` in KLayout with the sky130A layer files.
 
 **Result:** Flow complete with no setup or hold violations at the typical corner. Max fanout violations were reported as warnings.
+
+### Flow output
+![Flow complete](flow_complete.png)
+
+### Layout
+![spm layout](layout.png)
