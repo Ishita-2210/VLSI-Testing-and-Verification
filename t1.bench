@@ -1,7 +1,0 @@
-# t1
-INPUT(a)
-INPUT(b)
-INPUT(c)
-OUTPUT(y)
-n1 = AND(a, b)
-y = OR(n1, c)

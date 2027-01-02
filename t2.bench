@@ -1,6 +1,0 @@
-# t2
-INPUT(a)
-INPUT(b)
-OUTPUT(f)
-n1 = NAND(a, b)
-f = AND(n1, b)
